@@ -1,23 +1,29 @@
 # Hi, I'm @bekelehaile 👋
 
-Welcome to my GitHub profile.
+**Software Development Expert** focused on enterprise integration and digital platforms.
 
-## About
+I design and build reliable, scalable systems using modern Java and cloud-native technologies.
 
-- I build, learn, and share software projects on GitHub.
-- Interested in technology, open source, and continuous improvement.
-- Open to collaboration and new ideas.
+## Technology Focus
 
-## Skills
+- Spring Boot
+- Auth0
+- Apache Kafka
+- PostgreSQL
+- Enterprise integration
+- Digital platforms
 
-- Software development
-- Problem solving
-- Git and GitHub
+## What I Work On
 
-## GitHub
+- Designing scalable backend and integration architectures
+- Building secure APIs and identity-aware applications
+- Implementing event-driven systems with Kafka
+- Creating robust data solutions with PostgreSQL
+- Modernizing enterprise platforms and workflows
 
-- Explore my repositories below.
-- Feel free to open an issue or start a discussion to connect.
+## Connect
+
+Explore my repositories below, or open an issue or discussion to connect.
 
 <!--
 **bekelehaile/bekelehaile** is a ✨ special ✨ repository because its README appears on your GitHub profile.
