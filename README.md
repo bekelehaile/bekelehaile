@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm @bekelehaile 👋
+# Hi there 👋
 
 **Software Development Expert** focused on enterprise integration and digital platforms.
 
