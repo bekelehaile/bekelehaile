@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm @bekelehaile 👋
+
+Welcome to my GitHub profile.
+
+## About
+
+- I build, learn, and share software projects on GitHub.
+- Interested in technology, open source, and continuous improvement.
+- Open to collaboration and new ideas.
+
+## Skills
+
+- Software development
+- Problem solving
+- Git and GitHub
+
+## GitHub
+
+- Explore my repositories below.
+- Feel free to open an issue or start a discussion to connect.
 
 <!--
-**bekelehaile/bekelehaile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**bekelehaile/bekelehaile** is a ✨ special ✨ repository because its README appears on your GitHub profile.
 -->
