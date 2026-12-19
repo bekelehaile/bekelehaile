@@ -4,7 +4,7 @@
 
 **Software Development Expert** focused on enterprise integration and digital platforms.
 
-I design and build reliable, scalable systems using modern Java and cloud-native technologies.
+I design and build reliable, scalable systems using modern Java, Python, and cloud-native technologies.
 
 </div>
 
@@ -12,6 +12,7 @@ I design and build reliable, scalable systems using modern Java and cloud-native
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white" alt="Auth0" />
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
