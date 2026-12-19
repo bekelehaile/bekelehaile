@@ -27,13 +27,6 @@ I design and build reliable, scalable systems using modern Java and cloud-native
 - Creating robust data solutions with PostgreSQL
 - Modernizing enterprise platforms and workflows
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bekelehaile&show_icons=true&theme=tokyonight&hide_border=true" alt="Bekele Haile's GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekelehaile&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
 ## 🤝 Connect
 
 Explore my repositories below, or open an issue or discussion to connect.
